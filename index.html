@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fresnel Advisory | Private Investment Firm</title>
+  <meta name="description" content="A private investment firm focused on credit-oriented opportunities and strategic capital.">
+
+  <style>
+    :root {
+      --background: #f8f7f4;
+      --text: #242521;
+      --muted: #77766f;
+      --line: #deddd7;
+      --accent: #7a806e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--text);
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 88%);
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      min-height: 88px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 21px;
+      letter-spacing: -0.5px;
+    }
+
+    .nav-label,
+    .eyebrow,
+    .section-label,
+    .hero-bottom,
+    .focus-number,
+    .footer-inner {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 10px;
+    }
+
+    .nav-label {
+      color: var(--muted);
+    }
+
+    .hero {
+      min-height: 610px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 100px 0 120px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      max-width: 850px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(48px, 7.5vw, 88px);
+      font-weight: 400;
+      line-height: 1.08;
+      letter-spacing: -3px;
+    }
+
+    .hero-description {
+      max-width: 470px;
+      margin-top: 35px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .hero-bottom {
+      margin-top: 65px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: var(--muted);
+    }
+
+    .hero-bottom::before {
+      content: "";
+      width: 38px;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    section {
+      padding: 100px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 60px;
+      margin-bottom: 70px;
+    }
+
+    .section-label {
+      color: var(--muted);
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: -1px;
+    }
+
+    .section-copy {
+      max-width: 570px;
+      margin-top: 24px;
+      color: var(--muted);
+      line-height: 2;
+    }
+
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+    }
+
+    .focus-item {
+      padding: 30px 28px 20px 0;
+    }
+
+    .focus-item + .focus-item {
+      border-left: 1px solid var(--line);
+      padding-left: 28px;
+    }
+
+    .focus-number {
+      color: var(--accent);
+      margin-bottom: 25px;
+    }
+
+    .focus-item h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px;
+      font-weight: 400;
+      margin-bottom: 14px;
+    }
+
+    .focus-item p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .approach {
+      background: #efeee9;
+    }
+
+    .approach-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 100px;
+      align-items: start;
+    }
+
+    .approach-content h2 {
+      max-width: 450px;
+      margin-top: 30px;
+    }
+
+    .approach-text {
+      color: var(--muted);
+      line-height: 2;
+    }
+
+    .approach-text p + p {
+      margin-top: 22px;
+    }
+
+    .contact {
+      padding: 110px 0;
+    }
+
+    .contact-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 40px;
+    }
+
+    .contact h2 {
+      max-width: 550px;
+      margin-top: 30px;
+    }
+
+    .contact-link {
+      display: inline-block;
+      margin-top: 30px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid var(--accent);
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    .contact-link:hover {
+      color: var(--accent);
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 30px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        width: 86%;
+      }
+
+      nav {
+        min-height: 72px;
+      }
+
+      .hero {
+        min-height: 520px;
+        padding: 80px 0;
+      }
+
+      h1 {
+        letter-spacing: -1.8px;
+      }
+
+      section {
+        padding: 75px 0;
+      }
+
+      .section-heading {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 45px;
+      }
+
+      .focus-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .focus-item,
+      .focus-item + .focus-item {
+        padding: 28px 0;
+        border-left: none;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .focus-number {
+        margin-bottom: 12px;
+      }
+
+      .approach-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .contact-inner {
+        flex-direction: column;
+        align-items: start;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="brand">Fresnel Advisory</a>
+        <span class="nav-label">Private Investment Firm</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="container">
+      <div class="hero">
+        <p class="eyebrow">Private Investment Firm</p>
+
+        <h1>
+          Capital.<br>
+          Considered.
+        </h1>
+
+        <p class="hero-description">
+          A private investment firm focused on credit-oriented
+          opportunities, strategic lending, and disciplined
+          capital deployment.
+        </p>
+
+        <div class="hero-bottom">
+          International
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">01 — Investment Focus</p>
+
+          <div>
+            <h2>Focused on opportunity.<br>Grounded in discipline.</h2>
+
+            <p class="section-copy">
+              We evaluate select investment opportunities with an
+              emphasis on thoughtful underwriting, strategic
+              partnerships, and a considered approach to capital.
+            </p>
+          </div>
+        </div>
+
+        <div class="focus-grid">
+
+          <div class="focus-item">
+            <p class="focus-number">01</p>
+            <h3>Private Credit</h3>
+            <p>
+              Credit-oriented investment opportunities
+              across select markets.
+            </p>
+          </div>
+
+          <div class="focus-item">
+            <p class="focus-number">02</p>
+            <h3>Strategic Lending</h3>
+            <p>
+              Lending strategies developed through
+              established relationships and partnerships.
+            </p>
+          </div>
+
+          <div class="focus-item">
+            <p class="focus-number">03</p>
+            <h3>Capital Allocation</h3>
+            <p>
+              A disciplined approach to evaluating
+              opportunities and deploying capital.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="approach">
+      <div class="container">
+        <div class="approach-content">
+
+          <div>
+            <p class="section-label">02 — Our Approach</p>
+            <h2>Thoughtful by design.</h2>
+          </div>
+
+          <div class="approach-text">
+            <p>
+              We believe investment decisions should be
+              grounded in careful evaluation, clear
+              objectives, and a long-term perspective.
+            </p>
+
+            <p>
+              Through strategic relationships and a
+              selective investment approach, we seek
+              opportunities where disciplined capital
+              can create meaningful value.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="container">
+        <div class="contact-inner">
+
+          <div>
+            <p class="section-label">03 — Contact</p>
+
+            <h2>Inquiries and<br>correspondence.</h2>
+
+            <a
+              class="contact-link"
+              href="mailto:info@company.com"
+            >
+              ?@?.com &nbsp; ↗
+            </a>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span>© 2026 Fresnel Advisory</span>
+        <span>Private Investment Firm</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
