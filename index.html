@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,11 +10,12 @@
 
   <style>
     :root {
-      --background: #343530;
-      --text: #f0eee7;
-      --muted: #c0beb5;
-      --line: #50514b;
-      --accent: #b0b69a;
+      --background: #383934;
+      --section: #41423c;
+      --text: #efeee8;
+      --muted: #c0bfb6;
+      --line: #55564f;
+      --accent: #b2b69e;
     }
 
     * {
@@ -31,7 +33,7 @@
       color: var(--text);
       font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 14px;
-      line-height: 1.7;
+      line-height: 1.8;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -41,16 +43,18 @@
     }
 
     .container {
-      width: min(1120px, 88%);
+      width: min(1080px, 86%);
       margin: 0 auto;
     }
+
+    /* Navigation */
 
     header {
       border-bottom: 1px solid var(--line);
     }
 
     nav {
-      min-height: 88px;
+      height: 88px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -58,98 +62,108 @@
 
     .brand {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 21px;
+      font-size: 22px;
       letter-spacing: -0.5px;
-    }
-
-    .nav-label,
-    .eyebrow,
-    .section-label,
-    .hero-bottom,
-    .focus-number,
-    .footer-inner {
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-size: 10px;
     }
 
     .nav-label {
       color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
     }
 
+    /* Hero */
+
     .hero {
-      min-height: 610px;
+      min-height: 640px;
       display: flex;
       flex-direction: column;
+      align-items: center;
       justify-content: center;
-      padding: 100px 0 120px;
       text-align: center;
+      padding: 100px 20px;
     }
 
     .eyebrow {
       color: var(--accent);
-      margin-bottom: 30px;
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 32px;
     }
 
     h1 {
-      max-width: 850px;
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(48px, 7.5vw, 88px);
+      font-size: clamp(54px, 8vw, 94px);
       font-weight: 400;
       line-height: 1.08;
       letter-spacing: -3px;
     }
 
     .hero-description {
-      max-width: 470px;
-      margin-top: 35px;
+      max-width: 490px;
+      margin-top: 32px;
       color: var(--muted);
       font-size: 15px;
-      line-height: 1.9;
+      line-height: 2;
     }
 
-    .hero-bottom {
-      margin-top: 65px;
+    .hero-location {
       display: flex;
       align-items: center;
-      gap: 18px;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 55px;
       color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
     }
 
-    .hero-bottom::before {
+    .hero-location::before,
+    .hero-location::after {
       content: "";
-      width: 38px;
+      width: 30px;
       height: 1px;
       background: var(--accent);
     }
 
-    section {
-      padding: 100px 0;
-      border-top: 1px solid var(--line);
-    }
+    /* General sections */
 
-    .section-heading {
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 60px;
-      margin-bottom: 70px;
+    section {
+      border-top: 1px solid var(--line);
+      padding: 105px 0;
     }
 
     .section-label {
-      color: var(--muted);
+      color: var(--accent);
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
     }
 
-    h2 {
+    .section-title {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(32px, 4vw, 48px);
+      font-size: clamp(34px, 4.5vw, 52px);
       font-weight: 400;
-      line-height: 1.2;
+      line-height: 1.25;
       letter-spacing: -1px;
     }
 
-    .section-copy {
+    /* Investment focus */
+
+    .investment {
+      text-align: center;
+    }
+
+    .investment .section-title {
+      margin-top: 25px;
+    }
+
+    .section-intro {
       max-width: 570px;
-      margin-top: 24px;
+      margin: 25px auto 65px;
       color: var(--muted);
       line-height: 2;
     }
@@ -158,27 +172,30 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      text-align: center;
     }
 
     .focus-item {
-      padding: 30px 28px 20px 0;
+      padding: 38px 30px 42px;
     }
 
     .focus-item + .focus-item {
       border-left: 1px solid var(--line);
-      padding-left: 28px;
     }
 
     .focus-number {
       color: var(--accent);
-      margin-bottom: 25px;
+      font-size: 10px;
+      letter-spacing: 2px;
+      margin-bottom: 22px;
     }
 
     .focus-item h3 {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 23px;
+      font-size: 24px;
       font-weight: 400;
-      margin-bottom: 14px;
+      margin-bottom: 15px;
     }
 
     .focus-item p {
@@ -187,98 +204,122 @@
       line-height: 1.9;
     }
 
-    .approach {
-      background: #3d3e38;
-    }
+    /* Approach */
 
-    .approach-content {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 100px;
-      align-items: start;
+    .approach {
+      background: var(--section);
       text-align: center;
     }
 
-    .approach-content h2 {
-      max-width: 450px;
-      margin-top: 30px;
+    .approach-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .approach .section-title {
+      margin-top: 28px;
     }
 
     .approach-text {
+      max-width: 610px;
+      margin: 32px auto 0;
       color: var(--muted);
-      line-height: 2;
+      font-size: 14px;
+      line-height: 2.1;
     }
 
     .approach-text p + p {
       margin-top: 22px;
     }
 
+    /* Contact */
+
     .contact {
-      padding: 110px 0;
+      text-align: center;
+      padding: 115px 0;
     }
 
-    .contact-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      gap: 40px;
+    .contact .section-title {
+      margin-top: 28px;
     }
 
-    .contact h2 {
-      max-width: 550px;
-      margin-top: 30px;
+    .contact-description {
+      max-width: 430px;
+      margin: 25px auto 0;
+      color: var(--muted);
     }
 
     .contact-link {
       display: inline-block;
-      margin-top: 30px;
-      padding-bottom: 5px;
+      margin-top: 35px;
+      padding-bottom: 6px;
       border-bottom: 1px solid var(--accent);
       font-size: 12px;
       letter-spacing: 1px;
+      transition: color 0.2s ease;
     }
 
     .contact-link:hover {
       color: var(--accent);
     }
 
+    /* Footer */
+
     footer {
       border-top: 1px solid var(--line);
-      padding: 30px 0;
+      padding: 28px 0;
     }
 
     .footer-inner {
       display: flex;
       justify-content: space-between;
+      align-items: center;
       gap: 20px;
       color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
     }
+
+    /* Responsive */
 
     @media (max-width: 700px) {
       .container {
-        width: 86%;
+        width: 88%;
       }
 
       nav {
-        min-height: 72px;
+        height: 75px;
+      }
+
+      .brand {
+        font-size: 19px;
+      }
+
+      .nav-label {
+        font-size: 8px;
+        letter-spacing: 1px;
       }
 
       .hero {
-        min-height: 520px;
-        padding: 80px 0;
+        min-height: 540px;
+        padding: 80px 10px;
       }
 
       h1 {
-        letter-spacing: -1.8px;
+        font-size: clamp(48px, 12vw, 72px);
+        letter-spacing: -2px;
+      }
+
+      .hero-description {
+        font-size: 14px;
       }
 
       section {
-        padding: 75px 0;
+        padding: 80px 0;
       }
 
-      .section-heading {
-        grid-template-columns: 1fr;
-        gap: 25px;
+      .section-intro {
         margin-bottom: 45px;
       }
 
@@ -286,29 +327,22 @@
         grid-template-columns: 1fr;
       }
 
-      .focus-item,
+      .focus-item {
+        padding: 32px 20px;
+      }
+
       .focus-item + .focus-item {
-        padding: 28px 0;
         border-left: none;
-        border-bottom: 1px solid var(--line);
+        border-top: 1px solid var(--line);
       }
 
-      .focus-number {
-        margin-bottom: 12px;
-      }
-
-      .approach-content {
-        grid-template-columns: 1fr;
-        gap: 35px;
-      }
-
-      .contact-inner {
-        flex-direction: column;
-        align-items: start;
+      .approach-text {
+        font-size: 13px;
       }
 
       .footer-inner {
         flex-direction: column;
+        text-align: center;
         gap: 8px;
       }
     }
@@ -328,8 +362,11 @@
 
   <main>
 
+    <!-- Hero -->
+
     <div class="container">
       <div class="hero">
+
         <p class="eyebrow">Private Investment Firm</p>
 
         <h1>
@@ -343,33 +380,38 @@
           capital deployment.
         </p>
 
-        <div class="hero-bottom">
+        <div class="hero-location">
           International
         </div>
+
       </div>
     </div>
 
-    <section>
+    <!-- Investment Focus -->
+
+    <section class="investment">
       <div class="container">
-        <div class="section-heading">
-          <p class="section-label">01 — Investment Focus</p>
 
-          <div>
-            <h2>Focused on opportunity.<br>Grounded in discipline.</h2>
+        <p class="section-label">01 — Investment Focus</p>
 
-            <p class="section-copy">
-              We evaluate select investment opportunities with an
-              emphasis on thoughtful underwriting, strategic
-              partnerships, and a considered approach to capital.
-            </p>
-          </div>
-        </div>
+        <h2 class="section-title">
+          Focused on opportunity.<br>
+          Grounded in discipline.
+        </h2>
+
+        <p class="section-intro">
+          We evaluate select investment opportunities with an
+          emphasis on thoughtful underwriting, strategic
+          partnerships, and a considered approach to capital.
+        </p>
 
         <div class="focus-grid">
 
           <div class="focus-item">
             <p class="focus-number">01</p>
+
             <h3>Private Credit</h3>
+
             <p>
               Credit-oriented investment opportunities
               across select markets.
@@ -378,7 +420,9 @@
 
           <div class="focus-item">
             <p class="focus-number">02</p>
+
             <h3>Strategic Lending</h3>
+
             <p>
               Lending strategies developed through
               established relationships and partnerships.
@@ -387,7 +431,9 @@
 
           <div class="focus-item">
             <p class="focus-number">03</p>
+
             <h3>Capital Allocation</h3>
+
             <p>
               A disciplined approach to evaluating
               opportunities and deploying capital.
@@ -398,14 +444,18 @@
       </div>
     </section>
 
+    <!-- Approach -->
+
     <section class="approach">
       <div class="container">
-        <div class="approach-content">
 
-          <div>
-            <p class="section-label">02 — Our Approach</p>
-            <h2>Thoughtful by design.</h2>
-          </div>
+        <div class="approach-inner">
+
+          <p class="section-label">02 — Our Approach</p>
+
+          <h2 class="section-title">
+            Thoughtful by design.
+          </h2>
 
           <div class="approach-text">
             <p>
@@ -426,25 +476,29 @@
       </div>
     </section>
 
+    <!-- Contact -->
+
     <section class="contact">
       <div class="container">
-        <div class="contact-inner">
 
-          <div>
-            <p class="section-label">03 — Contact</p>
+        <p class="section-label">03 — Contact</p>
 
-            <h2>Inquiries and<br>correspondence.</h2>
+        <h2 class="section-title">
+          Inquiries and<br>
+          correspondence.
+        </h2>
 
-            <a
-              class="contact-link"
-              href="mailto:info@company.com"
-            >
-              ?@?.com &nbsp; ↗
-            </a>
-          </div>
+        <p class="contact-description">
+          For general inquiries, please contact our office.
+        </p>
 
+        <a
+          class="contact-link"
+          href="mailto:info@company.com"
+        >
+          ?@?.com &nbsp; ↗
+        </a>
 
-        </div>
       </div>
     </section>
 
@@ -454,7 +508,7 @@
     <div class="container">
       <div class="footer-inner">
         <span>© 2026 Fresnel Advisory</span>
-        <span>Private Investment Firm</span>
+        <span>International · Private Investment Firm</span>
       </div>
     </div>
   </footer>
