@@ -18,11 +18,6 @@
       --accent: #b2b69e;
     }
 
-    .logo {
-      height: 40px;
-      width: auto;
-      display: block;
-    }
     * {
       margin: 0;
       padding: 0;
@@ -66,11 +61,19 @@
     }
 
     .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
       font-family: Georgia, "Times New Roman", serif;
       font-size: 22px;
       letter-spacing: -0.5px;
     }
 
+    .logo {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
     .nav-label {
       color: var(--muted);
       font-size: 10px;
@@ -243,11 +246,12 @@
 
 <body>
 
-  <header>
+   <header>
     <div class="container">
       <nav>
-        <a href="#" class="brand">Fresnel Advisory
-          <img src="images/logo.png" alt="Fresnel Advisory" class="logo">
+        <a href="#" class="brand">
+          <img src="images/logo.png" alt="Fresnel Advisory logo" class="logo">
+          <span>Fresnel Advisory</span>
         </a>
         <span class="nav-label">Private Investment Firm</span>
       </nav>
